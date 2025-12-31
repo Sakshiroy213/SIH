@@ -1,0 +1,501 @@
+Beneficiary_ID,Gender,Age,Loan_Amount,Loan_Tenure_Months,Repayment_Rate,Previous_Loan_Default,Loan_Utilization_Ratio,Repeat_Borrower,Electricity_Usage_kWh,Mobile_Recharge_Freq,Mobile_Recharge_Amt,Utility_Bill_Timeliness,Govt_Survey_Income_Bracket,Region_Type,Credit_Risk_Score,Risk_Band
+B0001,Male,41,21613,24,100.0,0,0.81,1,192,3,285,99.5,Low,Rural,97.3,Low Risk–High Need
+B0002,Female,52,20589,6,42.9,0,0.6,1,153,9,285,61.7,Medium,Urban,66.7,Medium Risk
+B0003,Male,43,23918,6,98.6,0,0.7,1,253,2,277,98.7,Medium,Rural,95.1,Low Risk–High Need
+B0004,Male,53,30119,6,64.4,0,0.52,0,199,9,219,82.0,Medium,Rural,74.2,Low Risk–Low Need
+B0005,Male,23,37446,18,92.2,0,0.74,1,263,9,223,98.5,Low,Rural,90.2,Low Risk–High Need
+B0006,Female,38,23046,18,86.9,0,0.77,0,291,3,160,64.6,Low,Rural,80.2,Low Risk–Low Need
+B0007,Male,45,34818,12,74.0,0,0.61,0,224,5,166,79.6,Low,Rural,75.9,Low Risk–Low Need
+B0008,Male,51,45358,9,84.3,1,0.98,0,258,7,221,66.8,Low,Rural,64.6,Medium Risk
+B0009,Male,23,14324,24,92.7,0,0.95,1,142,10,140,62.0,High,Rural,82.9,Low Risk–Low Need
+B0010,Female,44,20787,24,64.2,0,0.86,1,223,9,278,84.7,Low,Urban,80.9,Low Risk–Low Need
+B0011,Male,52,19111,24,59.6,0,0.77,0,191,9,125,68.3,Low,Semi-Urban,68.0,Medium Risk
+B0012,Male,42,48110,12,80.1,1,0.93,0,227,8,111,83.5,Medium,Rural,59.4,Medium Risk
+B0013,Male,43,26389,18,88.5,0,0.57,1,197,10,94,64.5,Low,Rural,75.5,Low Risk–Low Need
+B0014,Male,22,24043,12,85.7,0,0.9,0,227,3,123,73.3,Medium,Urban,80.4,Low Risk–Low Need
+B0015,Female,47,38746,24,87.9,1,0.56,1,161,4,224,91.3,Medium,Rural,65.7,Medium Risk
+B0016,Male,22,32350,9,66.1,1,0.9,1,210,11,248,77.5,Low,Semi-Urban,59.5,Medium Risk
+B0017,Female,46,10117,6,89.1,0,0.64,0,168,9,133,85.1,High,Urban,81.5,Low Risk–Low Need
+B0018,Female,37,28935,18,47.2,1,0.94,0,108,7,123,85.9,Medium,Rural,47.3,High Risk–High Need
+B0019,Female,53,23234,18,72.7,0,0.97,1,92,11,177,93.8,Low,Rural,81.7,Low Risk–Low Need
+B0020,Male,29,48328,12,40.3,0,0.57,1,256,10,84,73.0,Low,Semi-Urban,57.0,Medium Risk
+B0021,Female,59,10846,18,59.5,0,0.73,0,61,11,188,87.5,Low,Rural,73.6,Low Risk–Low Need
+B0022,Male,49,20954,24,62.0,0,0.99,1,89,5,106,98.5,Medium,Rural,74.8,Low Risk–Low Need
+B0023,Female,46,23703,24,63.8,1,0.74,0,167,9,195,89.2,Medium,Semi-Urban,56.0,Medium Risk
+B0024,Female,55,32700,12,81.7,0,0.93,0,69,11,166,79.6,Medium,Rural,82.2,Low Risk–Low Need
+B0025,Female,45,42043,24,63.3,0,0.79,1,271,4,183,85.2,High,Urban,75.2,Low Risk–Low Need
+B0026,Female,44,16469,9,66.9,1,0.69,1,215,4,202,89.6,Medium,Urban,57.2,Medium Risk
+B0027,Female,33,40105,12,54.3,1,0.64,0,180,9,285,84.5,Medium,Rural,55.0,Medium Risk
+B0028,Female,27,36386,9,62.4,0,0.6,1,205,6,158,60.7,Low,Urban,68.0,Medium Risk
+B0029,Female,56,46976,6,53.6,0,0.88,0,233,4,122,67.8,Medium,Urban,66.5,Medium Risk
+B0030,Female,40,49051,9,44.4,0,0.69,0,139,11,176,92.4,Low,Semi-Urban,67.3,Medium Risk
+B0031,Male,21,12048,6,76.2,1,0.76,0,143,2,110,70.9,Medium,Urban,54.2,High Risk–High Need
+B0032,Male,28,49001,6,80.1,0,0.75,1,62,4,178,89.3,Low,Rural,81.8,Low Risk–Low Need
+B0033,Female,36,22941,9,77.2,1,0.79,0,254,10,96,74.9,Low,Urban,54.8,High Risk–High Need
+B0034,Female,34,11828,12,67.8,0,0.93,0,115,6,299,80.9,Low,Rural,83.5,Low Risk–Low Need
+B0035,Female,32,11917,24,62.8,0,0.99,0,86,11,162,62.7,Low,Rural,72.5,Low Risk–Low Need
+B0036,Male,43,30618,24,91.8,0,0.7,1,226,3,189,67.2,Medium,Urban,83.2,Low Risk–Low Need
+B0037,Female,35,42254,6,71.1,0,0.91,1,279,8,261,98.3,Low,Rural,85.3,Low Risk–High Need
+B0038,Male,48,49756,6,68.8,0,0.88,1,115,3,269,95.6,Medium,Urban,84.1,Low Risk–Low Need
+B0039,Male,54,30128,12,41.5,1,0.79,0,85,5,294,86.1,Low,Semi-Urban,52.1,High Risk–High Need
+B0040,Male,22,10009,18,60.5,0,0.98,1,231,8,111,78.4,Medium,Semi-Urban,71.3,Low Risk–Low Need
+B0041,Male,52,26644,9,62.8,0,0.6,0,75,5,247,87.0,Low,Rural,76.5,Low Risk–Low Need
+B0042,Male,43,32422,6,63.9,1,0.55,1,124,8,220,84.7,Low,Rural,54.8,High Risk–High Need
+B0043,Female,42,19865,24,74.8,0,0.93,1,249,8,291,82.7,Medium,Rural,86.2,Low Risk–High Need
+B0044,Female,45,12219,12,72.0,1,0.72,0,157,2,114,62.4,Low,Rural,51.1,High Risk–High Need
+B0045,Female,42,49809,9,76.5,0,0.92,1,217,7,212,85.3,Low,Rural,83.2,Low Risk–Low Need
+B0046,Female,42,15287,12,85.9,0,0.95,0,92,10,280,90.8,Low,Urban,91.5,Low Risk–High Need
+B0047,Female,26,44387,9,88.8,0,0.53,0,199,3,108,99.8,Low,Rural,81.2,Low Risk–Low Need
+B0048,Male,35,18512,9,83.1,0,0.94,0,197,4,149,60.4,Medium,Urban,79.2,Low Risk–Low Need
+B0049,Female,57,11342,6,97.3,1,0.72,0,57,11,232,89.2,Low,Rural,71.1,Low Risk–Low Need
+B0050,Female,53,29216,12,41.1,0,0.76,0,78,6,174,82.9,Medium,Urban,65.2,Medium Risk
+B0051,Male,28,37534,12,51.7,0,0.81,1,89,10,101,77.4,Medium,Rural,65.4,Medium Risk
+B0052,Female,25,24231,24,40.5,0,0.96,0,267,5,273,65.1,Low,Urban,69.2,Medium Risk
+B0053,Male,59,42293,24,78.8,0,0.51,1,207,2,252,76.4,High,Urban,80.7,Low Risk–Low Need
+B0054,Female,24,36614,6,93.9,1,0.74,0,258,5,148,74.2,Medium,Rural,63.5,Medium Risk
+B0055,Male,26,46258,6,54.6,0,0.84,0,177,7,298,72.1,Medium,Semi-Urban,76.0,Low Risk–Low Need
+B0056,Female,52,38253,18,95.6,0,0.86,1,133,6,168,89.2,Medium,Rural,88.6,Low Risk–High Need
+B0057,Female,50,27988,24,43.6,1,0.85,0,165,2,151,88.0,Medium,Urban,46.7,High Risk–High Need
+B0058,Male,55,41037,9,96.1,0,0.57,0,232,5,208,83.6,Medium,Urban,87.1,Low Risk–High Need
+B0059,Male,36,22219,12,61.1,1,0.65,1,193,7,291,97.5,Low,Semi-Urban,60.1,Medium Risk
+B0060,Male,33,10235,6,46.1,0,0.68,0,223,11,251,74.0,Low,Rural,68.9,Medium Risk
+B0061,Male,50,11908,12,69.2,0,0.9,0,111,11,166,69.8,Low,Urban,75.4,Low Risk–Low Need
+B0062,Male,39,18567,12,55.4,0,0.64,0,284,5,175,86.2,Low,Semi-Urban,70.2,Low Risk–Low Need
+B0063,Male,37,46298,18,57.1,1,0.61,1,56,10,154,68.0,Low,Semi-Urban,46.8,High Risk–High Need
+B0064,Male,39,15256,24,58.4,1,0.98,1,257,6,246,72.6,Low,Semi-Urban,56.4,Medium Risk
+B0065,Male,48,29019,6,88.2,0,0.5,1,94,9,133,69.0,Low,Semi-Urban,77.3,Low Risk–Low Need
+B0066,Female,46,18162,12,72.3,0,1.0,1,236,10,167,62.8,Medium,Semi-Urban,76.7,Low Risk–Low Need
+B0067,Female,57,15415,6,58.7,0,0.84,0,288,11,282,93.1,High,Urban,79.9,Low Risk–Low Need
+B0068,Male,46,46159,9,76.6,0,0.91,0,233,6,236,70.2,High,Urban,82.1,Low Risk–Low Need
+B0069,Female,43,15951,18,83.0,0,0.65,1,225,7,133,78.9,Low,Rural,78.2,Low Risk–Low Need
+B0070,Female,29,31852,9,56.4,1,0.51,0,204,2,297,61.7,Medium,Rural,51.8,High Risk–High Need
+B0071,Female,32,18007,6,64.8,0,0.87,0,230,8,95,88.0,High,Rural,72.6,Low Risk–Low Need
+B0072,Female,21,40523,6,47.3,0,0.92,0,264,5,178,73.2,Low,Rural,68.0,Medium Risk
+B0073,Male,21,33325,24,50.9,0,0.87,0,137,3,99,89.8,Low,Rural,67.5,Medium Risk
+B0074,Female,54,31204,12,80.9,0,0.57,1,122,6,125,76.5,High,Rural,75.8,Low Risk–Low Need
+B0075,Male,52,25524,12,50.9,0,0.88,0,212,4,274,67.8,Medium,Urban,73.0,Low Risk–Low Need
+B0076,Female,45,29282,9,71.5,0,0.88,0,228,7,272,80.5,Low,Urban,83.1,Low Risk–Low Need
+B0077,Female,21,33930,18,82.5,1,0.83,0,261,9,206,65.2,Low,Rural,61.4,Medium Risk
+B0078,Female,36,10077,12,46.4,0,0.88,1,86,8,137,77.6,Low,Rural,65.8,Medium Risk
+B0079,Male,59,30611,24,74.0,0,0.92,0,283,4,260,72.7,Medium,Urban,82.7,Low Risk–Low Need
+B0080,Female,25,26984,9,55.4,0,0.81,0,258,9,190,96.5,Medium,Rural,74.2,Low Risk–Low Need
+B0081,Male,42,24060,9,97.8,1,0.54,1,288,3,208,62.4,Low,Rural,64.3,Medium Risk
+B0082,Female,49,27449,24,69.0,1,0.74,1,272,11,160,87.8,Low,Rural,56.2,Medium Risk
+B0083,Male,23,28520,18,88.4,0,0.54,0,168,10,273,67.3,Medium,Urban,84.5,Low Risk–Low Need
+B0084,Female,32,19510,24,73.0,1,0.7,0,106,5,236,72.8,Medium,Rural,58.9,Medium Risk
+B0085,Male,46,39287,18,42.6,0,0.7,0,57,2,163,76.6,Low,Urban,63.7,Medium Risk
+B0086,Male,36,38173,24,78.0,0,0.53,0,256,9,149,96.3,High,Semi-Urban,78.4,Low Risk–Low Need
+B0087,Female,57,49711,24,97.1,0,0.67,0,144,8,87,69.7,Low,Urban,80.3,Low Risk–Low Need
+B0088,Male,42,21954,6,76.1,0,0.56,0,166,6,108,63.7,Low,Rural,71.0,Low Risk–Low Need
+B0089,Female,49,17804,9,89.2,0,0.9,0,271,11,191,72.7,Medium,Urban,85.1,Low Risk–High Need
+B0090,Female,34,16565,24,93.1,1,0.97,0,159,6,258,64.2,Low,Rural,69.5,Medium Risk
+B0091,Female,48,15984,24,53.7,1,0.54,1,69,8,240,65.1,Medium,Rural,48.6,High Risk–High Need
+B0092,Female,25,31526,12,52.7,0,0.98,1,173,6,210,83.0,Medium,Urban,73.8,Low Risk–Low Need
+B0093,Female,50,47438,9,76.7,0,0.76,1,280,9,267,62.4,Medium,Rural,81.0,Low Risk–Low Need
+B0094,Female,25,28574,12,64.7,0,0.65,0,102,7,242,61.2,Low,Urban,73.7,Low Risk–Low Need
+B0095,Female,32,19184,9,90.4,0,0.54,0,168,6,276,88.6,Low,Rural,88.6,Low Risk–High Need
+B0096,Female,36,29096,12,94.0,0,0.75,1,61,10,298,74.5,Low,Rural,91.2,Low Risk–High Need
+B0097,Female,46,12192,24,61.2,0,0.9,0,226,3,187,65.0,Medium,Rural,72.6,Low Risk–Low Need
+B0098,Female,46,44016,24,54.2,0,0.85,0,66,2,283,70.1,Medium,Semi-Urban,74.8,Low Risk–Low Need
+B0099,Female,41,21246,6,86.8,1,0.53,0,113,9,291,85.7,Medium,Rural,67.4,Medium Risk
+B0100,Male,59,28381,12,56.5,0,0.54,1,91,4,188,71.0,Medium,Rural,68.0,Medium Risk
+B0101,Male,56,46455,18,89.4,0,0.7,1,143,8,99,79.8,High,Urban,79.7,Low Risk–Low Need
+B0102,Female,53,36727,6,65.4,1,0.65,0,206,11,152,64.9,Medium,Rural,50.0,High Risk–High Need
+B0103,Female,50,14018,12,80.1,0,0.62,0,196,9,246,83.5,Low,Rural,83.1,Low Risk–Low Need
+B0104,Female,57,21302,12,45.7,0,0.64,1,287,7,83,72.6,Low,Urban,59.7,Medium Risk
+B0105,Female,43,11970,6,77.4,0,0.9,0,60,11,98,85.1,Medium,Semi-Urban,77.6,Low Risk–Low Need
+B0106,Female,30,37202,24,67.1,0,0.96,1,147,10,181,92.3,Low,Urban,79.3,Low Risk–Low Need
+B0107,Female,25,41110,12,75.2,1,0.7,1,227,8,298,84.5,Low,Semi-Urban,64.7,Medium Risk
+B0108,Female,56,27586,24,50.1,0,0.95,1,120,11,252,71.8,Medium,Urban,72.9,Low Risk–Low Need
+B0109,Female,54,34519,6,84.2,0,0.66,0,157,6,250,70.2,Medium,Semi-Urban,83.3,Low Risk–Low Need
+B0110,Male,51,41273,24,91.8,1,0.74,0,107,9,220,73.1,Low,Rural,66.1,Medium Risk
+B0111,Female,30,31951,9,53.0,1,0.61,0,83,3,220,66.6,Medium,Urban,48.3,High Risk–High Need
+B0112,Male,39,25374,18,45.7,1,0.82,1,69,8,267,67.2,Medium,Urban,49.9,High Risk–High Need
+B0113,Female,52,15788,12,41.4,0,0.99,1,99,5,264,91.6,Low,Rural,73.4,Low Risk–Low Need
+B0114,Female,21,15408,18,78.5,0,0.8,0,151,10,165,75.4,Low,Semi-Urban,79.0,Low Risk–Low Need
+B0115,Male,25,35053,24,76.4,1,0.68,0,265,2,299,77.4,Low,Urban,63.9,Medium Risk
+B0116,Female,24,19446,12,72.8,1,0.82,1,187,8,131,83.8,Medium,Urban,56.4,Medium Risk
+B0117,Male,36,10922,24,53.9,0,0.56,1,209,7,190,83.6,Medium,Rural,69.2,Medium Risk
+B0118,Female,44,43187,9,63.5,0,0.94,1,101,9,260,62.7,High,Rural,77.2,Low Risk–Low Need
+B0119,Female,36,20789,6,75.7,0,0.75,0,64,6,188,93.3,Medium,Rural,81.2,Low Risk–Low Need
+B0120,Male,22,42184,12,69.8,1,0.72,0,278,2,165,67.1,Low,Rural,53.4,High Risk–High Need
+B0121,Female,48,11120,9,99.3,0,0.79,1,133,2,122,88.9,Low,Urban,87.1,Low Risk–High Need
+B0122,Male,52,42154,9,48.2,0,0.81,1,180,10,290,90.9,Medium,Semi-Urban,75.5,Low Risk–Low Need
+B0123,Female,47,27334,12,81.7,0,0.54,0,86,11,279,88.6,Low,Rural,85.3,Low Risk–High Need
+B0124,Male,40,12336,24,64.3,0,0.84,0,175,7,279,83.2,Low,Urban,80.6,Low Risk–Low Need
+B0125,Male,44,48141,9,65.7,1,0.62,0,298,11,121,60.6,Low,Rural,47.6,High Risk–High Need
+B0126,Female,32,12243,18,83.1,0,0.86,0,89,6,169,74.4,Low,Rural,81.4,Low Risk–Low Need
+B0127,Female,55,29029,9,81.5,1,0.91,0,121,2,194,84.2,Low,Rural,64.0,Medium Risk
+B0128,Male,53,42265,24,99.5,1,0.9,1,89,7,105,75.5,Low,Rural,65.4,Medium Risk
+B0129,Female,53,47380,24,47.7,0,0.78,0,285,7,230,94.5,Low,Urban,72.6,Low Risk–Low Need
+B0130,Female,57,33710,18,46.2,0,0.76,1,105,4,122,72.4,Low,Rural,63.0,Medium Risk
+B0131,Female,32,39486,9,83.5,0,0.57,0,200,9,156,71.7,Medium,Semi-Urban,77.7,Low Risk–Low Need
+B0132,Male,23,16371,24,74.7,1,0.89,1,153,2,235,70.6,Medium,Urban,61.1,Medium Risk
+B0133,Male,21,16359,12,56.4,0,0.64,1,188,2,216,73.3,Low,Rural,70.8,Low Risk–Low Need
+B0134,Male,53,45996,6,44.8,0,0.75,0,159,7,99,82.3,Medium,Semi-Urban,62.7,Medium Risk
+B0135,Male,30,30103,6,45.1,1,0.64,0,241,11,263,88.3,Low,Semi-Urban,50.8,High Risk–High Need
+B0136,Male,49,24382,6,93.7,0,0.57,0,185,2,290,86.5,Medium,Rural,90.7,Low Risk–High Need
+B0137,Male,33,28755,9,51.5,1,0.81,0,142,7,118,92.3,High,Rural,48.4,High Risk–High Need
+B0138,Male,32,45659,18,59.4,0,0.53,1,143,2,258,95.4,Medium,Rural,76.3,Low Risk–Low Need
+B0139,Male,51,13756,24,53.6,0,0.87,1,105,7,91,92.6,Medium,Semi-Urban,68.6,Medium Risk
+B0140,Male,22,30609,12,61.3,0,0.66,0,109,4,286,60.8,Low,Semi-Urban,74.5,Low Risk–Low Need
+B0141,Female,55,26478,12,44.2,1,0.5,0,187,9,262,89.4,Low,Urban,49.2,High Risk–High Need
+B0142,Male,43,45442,9,71.1,0,0.76,0,88,7,285,68.3,High,Rural,80.5,Low Risk–Low Need
+B0143,Female,37,49666,6,44.1,1,0.52,1,77,2,90,65.3,Low,Rural,37.1,High Risk–High Need
+B0144,Female,46,20147,9,88.0,1,0.64,0,98,6,233,85.5,Low,Rural,66.1,Medium Risk
+B0145,Female,28,43561,18,54.0,0,0.85,0,213,9,121,72.8,Medium,Rural,67.1,Medium Risk
+B0146,Male,49,44884,18,72.4,1,0.53,1,174,4,234,62.3,Medium,Rural,55.3,Medium Risk
+B0147,Male,46,15779,24,92.8,0,0.92,1,62,7,90,65.5,High,Semi-Urban,80.6,Low Risk–Low Need
+B0148,Male,30,22298,24,79.1,0,0.5,0,273,6,117,60.0,Low,Urban,71.5,Low Risk–Low Need
+B0149,Male,46,24153,18,72.0,0,0.62,1,85,7,177,96.1,High,Urban,78.3,Low Risk–Low Need
+B0150,Female,54,20789,18,59.5,1,0.87,0,150,11,250,61.0,Low,Rural,54.2,High Risk–High Need
+B0151,Male,27,22999,18,60.0,0,0.66,0,75,2,98,68.4,Low,Rural,65.8,Medium Risk
+B0152,Male,24,10814,9,80.2,0,0.55,1,135,8,271,76.7,Medium,Urban,82.6,Low Risk–Low Need
+B0153,Male,31,20541,18,99.6,0,0.68,1,53,10,213,74.3,Low,Urban,88.4,Low Risk–High Need
+B0154,Male,49,34938,12,79.7,0,0.64,0,272,3,253,96.5,Low,Rural,85.4,Low Risk–High Need
+B0155,Male,56,12443,6,73.5,0,0.92,0,131,11,195,61.6,Medium,Semi-Urban,77.6,Low Risk–Low Need
+B0156,Female,45,20457,18,83.8,1,0.66,0,241,6,192,80.5,Low,Rural,61.8,Medium Risk
+B0157,Male,41,20380,6,67.9,1,0.89,0,215,11,249,87.2,Low,Rural,61.6,Medium Risk
+B0158,Female,56,17783,9,43.6,0,0.95,0,176,5,299,97.3,Low,Urban,76.5,Low Risk–Low Need
+B0159,Male,30,27368,6,73.7,1,0.72,0,137,7,144,84.8,Low,Rural,56.6,Medium Risk
+B0160,Female,57,25328,9,97.5,0,0.95,0,176,7,178,92.2,Low,Rural,91.2,Low Risk–High Need
+B0161,Male,29,36215,12,50.5,1,0.69,1,169,3,151,63.3,Medium,Rural,44.1,High Risk–High Need
+B0162,Male,44,43595,9,81.4,0,0.98,1,264,3,266,75.4,Medium,Urban,87.0,Low Risk–High Need
+B0163,Female,55,37306,9,52.1,0,0.54,1,71,5,131,75.0,Low,Urban,64.0,Medium Risk
+B0164,Female,55,29915,24,72.1,0,0.84,0,179,2,197,95.5,Medium,Urban,81.4,Low Risk–Low Need
+B0165,Female,56,49915,18,45.8,1,0.75,1,80,10,254,66.1,Low,Rural,48.4,High Risk–High Need
+B0166,Male,38,47219,18,67.0,0,0.69,1,168,8,199,66.1,Low,Semi-Urban,73.6,Low Risk–Low Need
+B0167,Female,59,25343,12,85.4,0,0.82,1,60,8,86,73.1,Medium,Semi-Urban,77.6,Low Risk–Low Need
+B0168,Male,52,48727,12,60.9,0,0.85,1,269,4,90,62.2,Low,Rural,66.7,Medium Risk
+B0169,Male,44,10126,18,79.9,0,0.5,1,95,4,182,67.3,High,Rural,76.2,Low Risk–Low Need
+B0170,Female,43,37632,24,87.7,0,0.58,0,145,2,140,98.6,Low,Semi-Urban,82.7,Low Risk–Low Need
+B0171,Female,52,30530,18,95.6,1,0.86,0,239,4,147,77.1,Medium,Urban,65.8,Medium Risk
+B0172,Male,57,49964,24,54.1,1,0.83,1,246,4,232,85.3,Low,Rural,54.3,High Risk–High Need
+B0173,Male,32,13368,12,64.0,0,0.98,1,241,5,219,89.0,Low,Semi-Urban,79.7,Low Risk–Low Need
+B0174,Female,33,13797,6,49.1,1,0.88,1,279,5,233,74.7,Low,Rural,51.3,High Risk–High Need
+B0175,Female,43,23718,12,99.5,0,0.98,0,59,4,181,65.9,Medium,Semi-Urban,88.5,Low Risk–High Need
+B0176,Female,45,44560,12,95.6,1,0.85,0,217,11,189,68.3,Medium,Semi-Urban,66.4,Medium Risk
+B0177,Male,55,21053,9,72.4,1,0.65,0,177,9,219,72.5,High,Rural,57.3,Medium Risk
+B0178,Male,50,32116,9,90.5,0,0.55,1,287,9,250,85.4,Low,Semi-Urban,87.0,Low Risk–High Need
+B0179,Male,37,46244,9,71.3,1,0.89,0,201,2,130,75.9,Low,Rural,55.3,Medium Risk
+B0180,Male,40,46185,9,77.4,0,0.82,0,148,8,196,60.3,Low,Rural,78.0,Low Risk–Low Need
+B0181,Male,45,11645,24,45.3,0,0.52,0,221,3,244,80.9,Medium,Rural,67.7,Medium Risk
+B0182,Male,42,29256,18,85.3,1,0.68,0,161,2,125,96.9,High,Urban,61.7,Medium Risk
+B0183,Female,33,45840,6,47.7,0,0.98,1,109,4,132,92.5,Low,Rural,69.4,Medium Risk
+B0184,Male,39,44622,12,89.6,0,0.75,1,239,5,167,93.0,Medium,Rural,85.6,Low Risk–High Need
+B0185,Male,56,47430,24,86.9,0,0.72,1,136,7,287,91.8,Low,Urban,90.1,Low Risk–High Need
+B0186,Male,32,49282,6,82.5,1,0.73,0,194,11,200,72.9,Medium,Urban,61.2,Medium Risk
+B0187,Female,39,12708,24,42.2,0,0.6,1,114,6,92,90.6,High,Urban,61.1,Medium Risk
+B0188,Male,32,21694,24,58.2,0,0.68,0,296,5,168,65.7,Low,Rural,68.3,Medium Risk
+B0189,Male,29,19524,12,55.8,1,0.68,1,272,9,204,86.3,Low,Semi-Urban,52.3,High Risk–High Need
+B0190,Female,27,41880,18,61.6,1,0.53,0,272,5,197,85.7,High,Semi-Urban,52.6,High Risk–High Need
+B0191,Male,48,49224,9,45.3,0,0.88,0,283,11,133,61.0,High,Rural,62.7,Medium Risk
+B0192,Male,34,46980,18,96.2,0,0.71,1,106,3,264,91.5,Medium,Semi-Urban,92.5,Low Risk–High Need
+B0193,Male,51,42409,12,73.2,0,0.91,1,232,4,195,96.1,Medium,Rural,82.5,Low Risk–Low Need
+B0194,Male,39,23224,12,58.3,0,0.93,0,155,7,197,70.7,Low,Rural,73.1,Low Risk–Low Need
+B0195,Male,36,35150,12,63.8,0,0.61,1,230,9,83,92.5,Medium,Rural,69.6,Medium Risk
+B0196,Female,25,44393,6,66.8,1,0.83,0,233,9,154,63.3,Medium,Urban,52.2,High Risk–High Need
+B0197,Female,55,17973,18,76.0,0,0.74,0,275,10,128,84.0,Medium,Semi-Urban,76.8,Low Risk–Low Need
+B0198,Female,32,18577,18,70.9,0,0.94,0,58,8,86,79.4,Low,Rural,74.0,Low Risk–Low Need
+B0199,Male,45,18070,24,95.2,0,0.61,0,71,3,189,81.8,Low,Rural,85.9,Low Risk–High Need
+B0200,Male,41,18666,24,69.8,1,0.84,0,190,9,201,97.0,Low,Rural,60.9,Medium Risk
+B0201,Male,56,46368,24,99.5,0,0.8,0,138,8,90,94.9,Low,Rural,86.5,Low Risk–High Need
+B0202,Female,43,16783,12,91.1,1,0.65,0,225,9,171,91.4,Low,Urban,65.2,Medium Risk
+B0203,Male,36,14971,18,52.5,0,0.57,1,67,4,261,70.9,Low,Rural,70.4,Low Risk–Low Need
+B0204,Male,59,23490,12,95.8,0,0.83,0,164,8,294,96.5,Low,Urban,95.8,Low Risk–High Need
+B0205,Female,59,11990,6,47.0,0,0.87,1,253,11,252,63.9,Low,Rural,69.7,Medium Risk
+B0206,Male,34,15299,24,89.0,0,0.66,0,217,10,102,94.1,Medium,Rural,81.4,Low Risk–Low Need
+B0207,Female,51,29956,12,62.8,0,0.82,1,194,4,107,73.1,Low,Rural,69.6,Medium Risk
+B0208,Female,25,32359,12,92.7,0,0.7,0,192,11,190,62.2,Low,Rural,82.9,Low Risk–Low Need
+B0209,Female,55,47148,6,92.1,0,0.86,0,155,7,136,86.8,Low,Rural,85.3,Low Risk–High Need
+B0210,Male,43,38734,9,88.4,1,0.6,0,64,3,105,69.3,Low,Rural,57.0,Medium Risk
+B0211,Male,49,14757,18,87.4,0,0.95,0,256,3,232,69.7,Medium,Rural,86.5,Low Risk–High Need
+B0212,Male,31,29097,9,58.3,1,0.64,0,112,6,133,72.2,Low,Rural,47.2,High Risk–High Need
+B0213,Male,38,20395,24,44.9,0,0.68,1,296,6,108,62.5,Medium,Rural,59.5,Medium Risk
+B0214,Male,32,26241,12,64.2,0,0.53,1,216,8,290,67.1,High,Semi-Urban,75.5,Low Risk–Low Need
+B0215,Male,29,48356,6,50.4,0,0.56,1,62,3,176,60.2,Medium,Urban,63.6,Medium Risk
+B0216,Male,30,37696,6,81.7,0,0.76,1,130,8,243,77.8,Medium,Rural,84.1,Low Risk–Low Need
+B0217,Female,37,14944,18,60.8,0,0.63,0,81,6,93,63.4,High,Semi-Urban,64.8,Medium Risk
+B0218,Male,58,29816,9,98.5,0,0.92,0,186,7,157,87.3,Medium,Rural,89.5,Low Risk–High Need
+B0219,Female,27,47011,18,78.5,0,0.51,0,89,9,114,69.4,Low,Urban,72.6,Low Risk–Low Need
+B0220,Male,33,34917,12,89.3,0,0.69,0,197,11,109,97.7,Low,Rural,82.7,Low Risk–Low Need
+B0221,Male,29,41195,18,48.0,0,0.67,0,267,5,171,94.9,High,Urban,68.7,Medium Risk
+B0222,Male,47,31566,6,91.7,1,0.51,0,268,8,96,71.6,Low,Urban,57.3,Medium Risk
+B0223,Female,22,19916,6,95.4,1,0.56,0,262,7,274,91.3,Low,Semi-Urban,71.2,Low Risk–Low Need
+B0224,Female,25,30806,24,69.2,1,0.71,0,131,11,287,92.1,Medium,Rural,62.9,Medium Risk
+B0225,Female,49,19984,24,76.4,1,0.75,1,126,3,237,99.5,Medium,Urban,64.8,Medium Risk
+B0226,Female,57,11759,12,85.9,0,0.7,1,257,9,172,83.9,Low,Semi-Urban,82.5,Low Risk–Low Need
+B0227,Male,58,36838,9,50.5,0,0.77,0,250,11,252,63.3,Medium,Semi-Urban,70.0,Low Risk–Low Need
+B0228,Female,39,12482,18,70.2,1,0.8,1,240,10,158,85.9,Low,Rural,56.9,Medium Risk
+B0229,Male,28,34442,12,63.9,0,0.5,1,125,6,189,85.0,Medium,Urban,72.8,Low Risk–Low Need
+B0230,Male,21,43719,24,48.8,0,0.73,0,221,11,296,85.5,Low,Semi-Urban,74.4,Low Risk–Low Need
+B0231,Female,42,37965,18,62.1,0,0.98,0,87,5,258,72.3,Low,Rural,78.4,Low Risk–Low Need
+B0232,Female,37,12079,24,44.1,0,0.76,0,260,7,181,94.4,Medium,Rural,68.4,Medium Risk
+B0233,Female,27,12717,18,41.5,0,0.84,1,237,9,185,98.4,Low,Semi-Urban,69.0,Medium Risk
+B0234,Female,45,37952,9,48.1,1,0.66,1,120,4,126,68.7,Medium,Rural,42.4,High Risk–High Need
+B0235,Female,24,30908,12,97.8,0,0.89,0,298,11,260,63.5,Low,Urban,90.5,Low Risk–High Need
+B0236,Female,56,34861,18,73.0,0,0.89,0,276,2,143,67.8,Low,Rural,75.4,Low Risk–Low Need
+B0237,Female,26,17311,6,97.9,1,0.76,0,97,5,245,92.8,Medium,Rural,72.9,Low Risk–Low Need
+B0238,Female,51,38071,6,65.9,0,0.99,0,67,5,143,87.1,Low,Rural,76.5,Low Risk–Low Need
+B0239,Male,39,33570,18,58.7,0,0.56,0,193,2,166,85.4,Low,Rural,70.2,Low Risk–Low Need
+B0240,Female,59,28449,18,70.4,0,0.51,1,232,10,296,76.1,Low,Urban,79.5,Low Risk–Low Need
+B0241,Female,47,43536,18,66.4,1,0.89,1,88,4,86,83.1,Medium,Rural,52.2,High Risk–High Need
+B0242,Male,30,48258,6,46.3,1,0.9,1,245,6,101,72.3,High,Rural,43.4,High Risk–High Need
+B0243,Female,46,38865,6,78.4,0,0.56,1,236,7,160,79.1,High,Rural,76.8,Low Risk–Low Need
+B0244,Male,39,16645,18,53.0,1,0.63,1,138,9,289,91.7,Low,Rural,55.7,Medium Risk
+B0245,Male,59,48000,24,77.2,0,0.51,0,273,7,248,99.2,Low,Rural,83.3,Low Risk–Low Need
+B0246,Female,23,36737,24,79.0,1,0.65,1,111,4,153,97.3,Low,Rural,60.3,Medium Risk
+B0247,Male,33,21485,9,49.1,1,0.89,0,281,7,217,97.4,Medium,Urban,54.0,High Risk–High Need
+B0248,Male,48,48565,12,43.7,1,0.76,1,190,2,264,76.1,Low,Rural,49.7,High Risk–High Need
+B0249,Male,40,35522,24,86.8,0,0.67,0,158,5,214,78.8,High,Semi-Urban,83.9,Low Risk–Low Need
+B0250,Male,48,22342,6,67.6,1,0.69,1,130,7,204,88.2,Low,Rural,57.4,Medium Risk
+B0251,Female,28,23087,24,43.5,1,0.5,0,290,8,129,96.9,High,Rural,43.4,High Risk–High Need
+B0252,Male,59,47641,9,99.7,0,0.65,0,278,11,298,65.7,Medium,Semi-Urban,91.1,Low Risk–High Need
+B0253,Female,21,44249,9,43.5,1,0.82,0,183,4,131,72.2,Medium,Urban,43.0,High Risk–High Need
+B0254,Male,23,20093,12,81.7,0,0.99,0,260,10,240,65.6,Low,Urban,84.4,Low Risk–Low Need
+B0255,Male,33,26438,24,99.0,1,0.92,1,126,8,80,84.5,Low,Rural,65.5,Medium Risk
+B0256,Male,48,36399,6,54.4,0,0.51,1,298,2,260,72.3,Low,Urban,70.7,Low Risk–Low Need
+B0257,Male,45,29846,6,48.5,1,0.95,0,237,3,267,73.0,Low,Semi-Urban,53.2,High Risk–High Need
+B0258,Female,53,25708,18,47.3,0,0.89,0,139,2,241,62.8,Low,Urban,69.3,Medium Risk
+B0259,Female,58,20998,6,58.2,0,0.89,0,63,10,83,74.0,Medium,Rural,67.4,Medium Risk
+B0260,Male,26,40678,12,46.1,0,0.73,0,144,10,224,94.5,Low,Rural,71.1,Low Risk–Low Need
+B0261,Male,52,20682,12,81.5,0,0.7,0,103,8,211,69.3,Medium,Urban,80.5,Low Risk–Low Need
+B0262,Female,41,18519,6,43.7,0,0.65,1,181,11,250,87.8,Medium,Rural,69.6,Medium Risk
+B0263,Male,36,41480,6,70.6,0,0.53,0,88,4,297,85.2,Low,Urban,81.2,Low Risk–Low Need
+B0264,Male,41,29694,18,99.8,0,0.61,0,121,6,83,94.5,High,Rural,84.3,Low Risk–Low Need
+B0265,Male,31,13300,6,88.8,0,0.62,0,74,5,80,65.3,Low,Urban,75.5,Low Risk–Low Need
+B0266,Female,57,16722,18,76.9,0,0.74,0,126,8,150,99.1,Low,Semi-Urban,80.5,Low Risk–Low Need
+B0267,Female,56,49986,18,58.4,1,0.87,0,209,10,257,83.3,Low,Semi-Urban,57.4,Medium Risk
+B0268,Female,55,34160,6,77.4,0,0.74,1,236,3,280,99.8,Medium,Urban,87.3,Low Risk–High Need
+B0269,Male,39,30059,9,71.6,1,0.53,0,279,9,268,96.5,Low,Urban,61.8,Medium Risk
+B0270,Male,40,45822,9,65.6,1,0.98,0,240,10,114,68.9,Low,Rural,52.1,High Risk–High Need
+B0271,Female,38,23575,18,47.8,0,0.97,0,215,11,87,62.2,Medium,Urban,62.5,Medium Risk
+B0272,Female,34,17970,6,93.2,0,0.89,0,169,11,231,70.2,Low,Semi-Urban,88.3,Low Risk–High Need
+B0273,Female,35,44911,9,67.0,1,1.0,0,269,10,290,81.1,Medium,Rural,63.5,Medium Risk
+B0274,Female,51,31591,6,51.7,0,0.77,1,102,11,115,66.9,High,Rural,64.2,Medium Risk
+B0275,Male,21,41821,6,62.1,0,0.98,1,271,8,257,66.7,High,Semi-Urban,77.5,Low Risk–Low Need
+B0276,Female,23,19503,6,64.8,0,0.54,0,244,10,202,78.5,Low,Rural,73.2,Low Risk–Low Need
+B0277,Male,36,28922,24,89.7,1,0.68,0,205,10,122,61.3,Low,Semi-Urban,58.0,Medium Risk
+B0278,Female,43,22175,6,84.0,0,0.61,0,180,4,106,64.9,Low,Semi-Urban,74.7,Low Risk–Low Need
+B0279,Male,31,31389,24,86.2,0,0.6,0,286,5,111,76.6,Low,Urban,77.5,Low Risk–Low Need
+B0280,Female,32,10822,18,40.7,1,0.57,1,295,3,157,62.5,Low,Urban,39.2,High Risk–High Need
+B0281,Female,30,27327,9,65.0,1,0.81,1,275,11,200,75.9,Low,Semi-Urban,55.5,Medium Risk
+B0282,Female,52,16150,9,68.9,0,0.89,0,257,4,225,79.0,High,Semi-Urban,79.6,Low Risk–Low Need
+B0283,Female,36,14425,9,41.2,0,0.79,0,199,6,235,78.1,High,Urban,67.8,Medium Risk
+B0284,Male,28,26032,9,55.6,1,0.57,0,145,6,236,94.8,Low,Semi-Urban,54.0,High Risk–High Need
+B0285,Female,58,12198,9,85.6,0,0.91,1,215,7,95,81.2,Low,Rural,80.3,Low Risk–Low Need
+B0286,Male,32,30079,9,48.2,0,0.82,1,249,8,178,78.7,Low,Urban,68.2,Medium Risk
+B0287,Male,44,46220,9,72.1,0,0.69,0,296,8,126,76.4,Low,Semi-Urban,73.5,Low Risk–Low Need
+B0288,Male,48,23859,18,52.9,1,0.84,0,121,2,266,92.7,Medium,Urban,56.8,Medium Risk
+B0289,Male,28,41419,6,40.7,0,0.63,1,111,3,110,95.8,Medium,Semi-Urban,62.4,Medium Risk
+B0290,Female,48,18705,12,54.5,1,0.67,0,234,10,83,94.1,High,Urban,46.8,High Risk–High Need
+B0291,Male,56,33236,24,98.6,1,0.96,0,55,11,244,86.9,Medium,Rural,74.3,Low Risk–Low Need
+B0292,Male,46,32419,12,88.1,0,0.65,0,255,3,96,65.5,Medium,Urban,76.4,Low Risk–Low Need
+B0293,Male,28,29978,12,97.6,0,0.73,1,81,7,118,71.1,Medium,Rural,82.9,Low Risk–Low Need
+B0294,Female,48,47609,6,69.3,0,0.95,0,148,2,127,61.8,Low,Rural,72.8,Low Risk–Low Need
+B0295,Female,48,25358,6,46.6,0,0.85,0,187,4,253,97.2,Medium,Urban,74.4,Low Risk–Low Need
+B0296,Female,57,44177,6,72.9,0,0.53,1,180,3,297,86.4,Low,Rural,82.3,Low Risk–Low Need
+B0297,Female,56,39378,9,67.3,1,0.57,0,236,4,255,89.9,Low,Rural,58.9,Medium Risk
+B0298,Male,47,47334,18,90.7,0,0.5,0,125,6,118,72.5,Low,Urban,78.1,Low Risk–Low Need
+B0299,Male,37,21382,9,45.9,1,0.82,0,226,11,211,93.8,Low,Semi-Urban,51.2,High Risk–High Need
+B0300,Female,29,24596,18,69.3,0,0.72,0,108,7,109,70.4,High,Rural,70.9,Low Risk–Low Need
+B0301,Male,53,43572,18,49.0,0,0.57,1,80,10,237,60.1,Low,Rural,66.2,Medium Risk
+B0302,Male,40,23221,12,59.5,0,0.98,0,142,11,101,75.1,Low,Rural,69.9,Medium Risk
+B0303,Male,33,11279,12,84.2,0,0.76,0,118,5,282,82.8,Low,Rural,87.8,Low Risk–High Need
+B0304,Female,48,17083,18,68.6,1,0.62,0,239,8,145,79.1,Medium,Urban,52.8,High Risk–High Need
+B0305,Female,49,27771,18,62.6,0,0.75,1,101,7,187,94.5,Low,Rural,76.1,Low Risk–Low Need
+B0306,Male,33,39975,9,63.7,0,0.84,1,138,3,91,64.2,High,Rural,68.1,Medium Risk
+B0307,Female,55,29063,9,67.6,0,0.54,0,176,11,115,82.2,High,Rural,70.5,Low Risk–Low Need
+B0308,Female,26,12106,12,87.1,0,0.64,0,218,9,97,80.5,Medium,Semi-Urban,78.2,Low Risk–Low Need
+B0309,Female,38,34557,6,93.5,0,0.9,1,80,8,169,71.3,Medium,Rural,85.5,Low Risk–High Need
+B0310,Female,25,30607,18,97.3,0,0.73,0,262,8,260,92.9,Low,Urban,93.2,Low Risk–High Need
+B0311,Female,45,47599,9,87.2,1,0.77,1,299,9,278,90.1,Low,Urban,70.0,Low Risk–Low Need
+B0312,Male,22,38529,12,58.9,0,0.72,1,133,2,80,89.3,Medium,Urban,68.2,Medium Risk
+B0313,Female,30,45954,9,81.3,1,0.52,1,280,2,206,95.0,Low,Urban,62.3,Medium Risk
+B0314,Male,50,37856,18,66.3,0,0.58,0,176,9,265,88.9,Low,Rural,78.9,Low Risk–Low Need
+B0315,Male,25,12573,18,55.3,0,0.72,0,199,5,169,69.3,Medium,Urban,68.2,Medium Risk
+B0316,Female,53,22808,24,90.5,0,0.6,1,181,6,166,88.2,Low,Urban,83.7,Low Risk–Low Need
+B0317,Male,21,45367,6,42.3,0,0.52,0,62,9,169,72.3,High,Urban,61.4,Medium Risk
+B0318,Male,38,46801,24,94.1,0,0.92,0,94,6,213,69.7,Low,Urban,87.9,Low Risk–High Need
+B0319,Male,52,44072,12,67.7,0,0.99,1,176,11,149,62.9,Medium,Urban,73.9,Low Risk–Low Need
+B0320,Female,31,33752,9,78.2,0,0.9,1,219,5,123,89.8,Medium,Urban,79.9,Low Risk–Low Need
+B0321,Female,41,27685,12,79.6,0,0.93,0,163,7,279,88.4,Medium,Rural,88.4,Low Risk–High Need
+B0322,Male,46,21372,18,93.7,0,0.62,0,226,6,231,69.4,Low,Rural,85.6,Low Risk–High Need
+B0323,Female,45,18996,24,78.2,1,0.98,0,69,8,165,90.0,Medium,Urban,62.8,Medium Risk
+B0324,Female,42,26458,24,76.8,0,0.6,1,293,11,98,96.7,High,Rural,76.1,Low Risk–Low Need
+B0325,Female,47,41889,24,44.0,0,0.98,1,254,8,180,64.3,Low,Rural,66.0,Medium Risk
+B0326,Female,33,36665,12,71.1,0,1.0,0,130,5,225,69.3,Low,Urban,80.1,Low Risk–Low Need
+B0327,Male,53,48243,18,49.0,0,0.86,0,231,6,174,90.0,Medium,Urban,70.4,Low Risk–Low Need
+B0328,Male,54,41653,9,84.2,0,0.99,1,213,4,180,71.0,Medium,Rural,83.2,Low Risk–Low Need
+B0329,Female,55,36657,9,70.7,0,0.78,0,274,5,109,85.0,Low,Rural,74.3,Low Risk–Low Need
+B0330,Female,21,49952,12,80.8,0,0.63,0,178,5,249,63.2,High,Urban,80.6,Low Risk–Low Need
+B0331,Male,41,32180,24,42.5,0,0.72,1,192,4,112,78.1,Low,Urban,61.5,Medium Risk
+B0332,Male,26,41896,6,45.1,0,0.8,0,254,11,281,89.6,Low,Semi-Urban,73.5,Low Risk–Low Need
+B0333,Female,48,22875,12,83.0,0,0.54,1,66,6,91,87.5,Medium,Urban,76.3,Low Risk–Low Need
+B0334,Male,37,11622,12,44.3,0,0.81,0,201,6,197,92.6,Medium,Urban,69.6,Medium Risk
+B0335,Female,25,26725,18,44.3,0,0.99,0,107,8,173,95.1,High,Semi-Urban,70.5,Low Risk–Low Need
+B0336,Female,51,25646,9,40.7,0,0.6,1,121,5,234,90.9,High,Semi-Urban,67.6,Medium Risk
+B0337,Male,25,27029,12,97.4,1,0.9,0,291,5,246,86.9,Low,Rural,73.3,Low Risk–Low Need
+B0338,Male,58,39402,12,84.3,0,0.95,1,268,10,216,61.3,Low,Rural,83.2,Low Risk–Low Need
+B0339,Female,23,14263,24,61.2,0,0.97,0,158,7,228,81.4,Low,Urban,77.8,Low Risk–Low Need
+B0340,Female,43,40987,24,57.8,0,0.98,0,72,5,155,61.5,Medium,Urban,69.9,Medium Risk
+B0341,Male,57,18646,6,61.0,1,0.76,0,223,3,108,92.3,High,Rural,51.2,High Risk–High Need
+B0342,Female,57,37529,18,86.5,0,0.99,0,121,7,240,72.8,Low,Urban,87.4,Low Risk–High Need
+B0343,Male,30,21664,6,79.7,0,0.88,0,57,3,269,82.5,Low,Rural,86.5,Low Risk–High Need
+B0344,Female,30,45737,24,51.1,0,0.58,0,108,6,196,71.2,Low,Semi-Urban,66.7,Medium Risk
+B0345,Male,39,45796,9,50.4,0,0.74,0,267,7,94,91.3,Medium,Semi-Urban,66.0,Medium Risk
+B0346,Male,37,34027,24,45.9,0,0.86,0,160,5,81,95.5,Low,Urban,65.3,Medium Risk
+B0347,Male,41,39373,18,79.6,0,0.62,1,236,4,259,75.9,Low,Rural,82.4,Low Risk–Low Need
+B0348,Female,34,46397,24,85.9,1,0.82,1,62,8,196,94.5,Medium,Rural,66.5,Medium Risk
+B0349,Female,29,30609,18,55.9,0,0.83,1,216,3,251,70.7,Medium,Semi-Urban,73.8,Low Risk–Low Need
+B0350,Male,21,45835,18,41.3,1,0.58,0,278,7,261,81.4,Medium,Urban,47.6,High Risk–High Need
+B0351,Female,33,48709,18,44.9,1,0.78,0,290,5,97,94.4,Medium,Urban,44.8,High Risk–High Need
+B0352,Male,24,29250,18,98.1,0,0.89,1,205,7,82,73.0,Low,Urban,83.2,Low Risk–Low Need
+B0353,Male,21,31172,18,57.7,0,0.75,0,266,5,214,98.2,Medium,Rural,76.0,Low Risk–Low Need
+B0354,Female,52,21555,9,86.2,0,0.51,0,238,5,250,64.9,Medium,Rural,81.8,Low Risk–Low Need
+B0355,Female,54,31874,6,77.5,0,0.5,1,65,5,289,60.7,High,Rural,79.6,Low Risk–Low Need
+B0356,Male,48,23081,12,62.9,0,0.68,1,168,10,245,96.2,Low,Rural,78.6,Low Risk–Low Need
+B0357,Female,51,34063,6,52.3,1,0.96,0,51,8,244,62.7,Low,Urban,52.1,High Risk–High Need
+B0358,Female,28,16819,18,47.3,1,0.61,0,295,4,265,99.7,Low,Rural,53.2,High Risk–High Need
+B0359,Male,59,35712,9,76.9,0,0.82,1,259,4,240,98.1,Low,Urban,85.7,Low Risk–High Need
+B0360,Male,46,34762,24,86.5,0,0.61,0,194,7,187,65.5,Medium,Semi-Urban,79.9,Low Risk–Low Need
+B0361,Female,54,21046,9,78.6,1,0.66,1,79,7,266,81.5,Low,Semi-Urban,63.6,Medium Risk
+B0362,Male,23,41463,18,71.8,1,0.92,1,152,5,174,67.4,Low,Semi-Urban,56.7,Medium Risk
+B0363,Male,32,38769,9,42.5,1,0.86,1,62,10,201,77.1,Low,Semi-Urban,47.2,High Risk–High Need
+B0364,Female,21,33150,9,98.1,0,0.55,0,145,5,90,62.5,Low,Urban,78.6,Low Risk–Low Need
+B0365,Male,25,12711,18,87.9,0,0.71,0,291,10,147,69.0,Low,Urban,80.0,Low Risk–Low Need
+B0366,Male,50,14853,9,57.6,0,0.51,1,270,5,202,74.5,Low,Rural,69.4,Medium Risk
+B0367,Female,50,39077,12,98.8,0,0.74,1,287,3,289,77.5,Low,Semi-Urban,93.0,Low Risk–High Need
+B0368,Female,37,33863,12,76.1,0,0.83,1,143,3,275,99.1,Medium,Urban,87.4,Low Risk–High Need
+B0369,Male,43,31792,9,74.9,0,0.56,0,131,6,192,92.3,Medium,Urban,79.0,Low Risk–Low Need
+B0370,Male,35,18942,24,84.9,0,0.64,0,62,5,177,89.5,Low,Semi-Urban,82.6,Low Risk–Low Need
+B0371,Female,57,11762,18,88.7,0,0.7,1,220,8,172,81.5,High,Urban,83.3,Low Risk–Low Need
+B0372,Female,41,41987,12,79.4,0,0.96,1,262,6,295,93.6,Medium,Rural,90.2,Low Risk–High Need
+B0373,Female,34,25850,24,47.7,0,1.0,1,143,7,101,73.6,Medium,Rural,65.2,Medium Risk
+B0374,Female,22,22112,9,60.3,0,0.52,1,198,11,273,88.4,Low,Urban,76.2,Low Risk–Low Need
+B0375,Male,31,34058,24,95.7,0,0.88,0,161,5,251,99.8,Low,Urban,94.6,Low Risk–High Need
+B0376,Female,59,48890,6,53.5,0,0.69,1,104,3,206,72.6,Low,Rural,69.5,Medium Risk
+B0377,Female,58,10481,12,62.3,1,0.7,1,130,11,213,87.0,Low,Rural,55.6,Medium Risk
+B0378,Male,54,42921,9,65.9,0,0.88,0,217,10,249,93.8,Low,Semi-Urban,81.7,Low Risk–Low Need
+B0379,Female,58,11524,18,66.4,0,0.96,1,260,11,104,96.6,High,Rural,75.8,Low Risk–Low Need
+B0380,Male,54,44888,9,76.8,0,0.98,0,165,8,264,88.7,Low,Urban,87.0,Low Risk–High Need
+B0381,Female,38,25048,18,96.6,1,0.79,0,192,5,164,71.3,Low,Rural,65.4,Medium Risk
+B0382,Female,50,45111,9,54.4,0,0.68,1,250,4,134,73.1,Medium,Rural,66.2,Medium Risk
+B0383,Female,35,47904,24,47.3,0,0.89,0,229,11,223,60.8,Low,Urban,68.1,Medium Risk
+B0384,Male,47,44008,24,51.8,0,0.63,0,251,4,174,90.4,Medium,Rural,69.3,Medium Risk
+B0385,Male,54,10060,24,93.2,0,0.78,0,157,10,221,61.7,Medium,Urban,85.4,Low Risk–High Need
+B0386,Female,58,19130,6,78.7,0,0.68,0,272,6,246,94.6,Medium,Urban,84.8,Low Risk–Low Need
+B0387,Male,53,28023,18,57.2,0,0.83,0,102,4,235,64.7,High,Urban,72.6,Low Risk–Low Need
+B0388,Male,44,23350,24,89.0,1,0.62,0,264,6,299,66.9,Low,Rural,66.8,Medium Risk
+B0389,Male,35,34354,6,91.7,0,0.6,1,177,3,258,79.1,Medium,Rural,87.4,Low Risk–High Need
+B0390,Male,50,38145,18,90.8,1,0.96,0,229,5,198,89.5,High,Rural,69.2,Medium Risk
+B0391,Male,37,44020,9,95.1,1,0.55,0,207,11,256,65.6,Medium,Rural,66.2,Medium Risk
+B0392,Male,25,30587,6,55.1,0,0.75,0,210,3,88,77.6,Low,Semi-Urban,65.6,Medium Risk
+B0393,Female,49,19650,12,85.3,1,0.61,1,106,3,265,79.3,High,Urban,65.4,Medium Risk
+B0394,Female,24,29933,6,67.6,0,0.52,0,101,9,252,68.5,Low,Urban,75.1,Low Risk–Low Need
+B0395,Male,30,30581,6,90.5,0,0.52,1,186,2,229,64.6,High,Urban,82.5,Low Risk–Low Need
+B0396,Female,37,33393,18,83.7,0,0.59,1,231,8,239,93.5,Low,Urban,85.4,Low Risk–High Need
+B0397,Female,30,33051,9,86.6,0,0.93,1,160,6,276,80.1,Medium,Rural,89.8,Low Risk–High Need
+B0398,Female,37,36212,12,79.4,0,0.64,0,50,9,294,60.6,High,Rural,82.0,Low Risk–Low Need
+B0399,Female,40,14090,24,50.6,0,0.98,1,93,2,276,92.1,Low,Rural,77.7,Low Risk–Low Need
+B0400,Male,44,16960,24,72.7,0,0.79,0,276,8,121,99.2,Low,Urban,77.9,Low Risk–Low Need
+B0401,Female,25,45772,6,99.1,0,0.72,1,124,6,132,84.2,Low,Rural,86.1,Low Risk–High Need
+B0402,Female,54,31520,18,96.2,0,0.79,1,147,5,266,80.1,High,Rural,91.7,Low Risk–High Need
+B0403,Male,26,46408,18,42.6,0,0.76,0,257,8,153,95.1,Medium,Urban,66.6,Medium Risk
+B0404,Male,22,38470,24,49.9,0,0.88,0,58,11,118,98.1,Medium,Rural,69.4,Medium Risk
+B0405,Female,33,30491,12,47.9,0,0.64,0,81,3,201,90.2,Medium,Semi-Urban,69.1,Medium Risk
+B0406,Female,31,11341,9,83.6,1,0.68,1,64,2,94,77.8,Medium,Rural,56.6,Medium Risk
+B0407,Female,43,34791,12,89.1,0,0.95,0,189,2,278,83.7,Low,Rural,91.6,Low Risk–High Need
+B0408,Female,36,10338,9,52.8,1,0.97,0,274,2,236,88.0,Low,Rural,55.8,Medium Risk
+B0409,Female,51,15895,24,70.4,0,0.95,0,286,6,202,67.8,Medium,Urban,77.9,Low Risk–Low Need
+B0410,Female,31,22254,9,90.4,0,0.71,1,255,11,190,77.9,Low,Rural,84.4,Low Risk–Low Need
+B0411,Male,36,21344,18,84.0,0,0.89,1,298,8,210,93.2,Low,Urban,87.0,Low Risk–High Need
+B0412,Female,28,11750,6,72.5,0,0.74,1,234,3,162,86.2,Low,Urban,77.4,Low Risk–Low Need
+B0413,Female,24,12421,6,75.4,0,0.75,1,185,11,89,76.4,Low,Rural,73.6,Low Risk–Low Need
+B0414,Male,24,49887,24,70.5,1,0.6,0,121,9,171,86.5,High,Semi-Urban,55.7,Medium Risk
+B0415,Male,45,15319,18,57.9,0,0.8,0,204,5,108,64.7,Low,Rural,66.3,Medium Risk
+B0416,Male,23,25896,12,73.9,1,0.59,1,239,4,286,76.1,Medium,Rural,61.2,Medium Risk
+B0417,Male,52,21918,18,81.3,1,0.67,0,61,11,114,91.7,Low,Semi-Urban,58.7,Medium Risk
+B0418,Female,23,35064,6,92.4,1,0.93,0,114,9,85,68.8,Low,Semi-Urban,60.8,Medium Risk
+B0419,Female,47,37935,6,78.2,1,0.6,0,156,3,219,67.4,Low,Rural,58.3,Medium Risk
+B0420,Female,49,47641,18,85.7,0,0.54,0,281,4,190,98.0,Medium,Urban,83.9,Low Risk–Low Need
+B0421,Female,52,39711,18,49.6,0,0.53,0,91,4,117,68.4,Medium,Semi-Urban,61.3,Medium Risk
+B0422,Female,39,14806,6,67.7,0,0.97,1,239,11,156,70.4,High,Urban,75.1,Low Risk–Low Need
+B0423,Female,41,22182,12,40.6,0,0.75,0,164,2,172,98.8,Medium,Rural,67.2,Medium Risk
+B0424,Male,25,32297,24,54.8,0,0.7,0,188,7,226,89.4,Medium,Urban,73.6,Low Risk–Low Need
+B0425,Female,38,29541,24,83.6,1,0.91,0,152,3,146,88.0,Medium,Rural,63.0,Medium Risk
+B0426,Male,48,38921,18,99.5,0,0.92,1,220,2,215,94.1,High,Urban,93.9,Low Risk–High Need
+B0427,Male,42,26774,24,46.0,0,0.67,0,144,3,87,64.6,Medium,Rural,59.1,Medium Risk
+B0428,Female,41,47198,6,64.1,0,0.85,1,66,7,201,88.2,Low,Rural,77.4,Low Risk–Low Need
+B0429,Male,26,18820,6,88.0,0,0.89,1,274,5,163,80.1,Medium,Urban,84.3,Low Risk–Low Need
+B0430,Female,21,34070,18,52.2,0,0.83,0,209,7,254,93.2,Medium,Rural,75.9,Low Risk–Low Need
+B0431,Male,25,14232,18,73.3,1,0.58,1,299,10,211,80.3,Medium,Semi-Urban,57.7,Medium Risk
+B0432,Female,32,21122,18,84.0,0,0.94,1,270,11,258,84.8,Low,Semi-Urban,88.6,Low Risk–High Need
+B0433,Male,46,25023,12,77.0,0,0.77,1,262,11,164,79.1,High,Urban,78.6,Low Risk–Low Need
+B0434,Female,54,18007,24,51.3,0,0.64,1,134,9,274,79.1,High,Rural,72.5,Low Risk–Low Need
+B0435,Female,34,27905,18,61.3,0,0.71,0,217,2,124,90.7,Low,Rural,71.4,Low Risk–Low Need
+B0436,Female,46,39398,9,87.0,0,0.52,0,200,9,215,85.1,High,Rural,83.5,Low Risk–Low Need
+B0437,Female,47,44268,9,73.3,0,0.56,0,105,10,166,85.3,Low,Urban,76.0,Low Risk–Low Need
+B0438,Female,29,16737,6,40.3,0,0.88,0,183,7,95,78.0,Low,Rural,61.4,Medium Risk
+B0439,Male,46,46062,24,85.7,0,0.5,1,135,11,156,81.2,Low,Semi-Urban,79.3,Low Risk–Low Need
+B0440,Male,42,35510,18,42.1,0,0.71,0,227,6,274,89.8,Low,Rural,71.1,Low Risk–Low Need
+B0441,Male,50,29426,9,84.7,0,0.76,1,151,7,88,93.0,Medium,Rural,79.8,Low Risk–Low Need
+B0442,Female,37,47265,24,52.1,0,0.53,1,214,7,139,87.9,Low,Rural,66.3,Medium Risk
+B0443,Male,46,27850,6,97.5,0,0.99,1,286,10,157,97.0,Low,Urban,91.3,Low Risk–High Need
+B0444,Female,56,10614,12,62.1,0,0.61,1,241,5,156,92.8,Low,Rural,72.7,Low Risk–Low Need
+B0445,Female,21,31776,24,59.6,1,0.65,0,292,3,150,82.5,Low,Rural,50.2,High Risk–High Need
+B0446,Male,28,34077,24,48.9,0,0.65,0,103,10,94,86.9,Low,Urban,63.8,Medium Risk
+B0447,Male,55,19374,12,58.3,0,0.62,0,249,3,150,97.1,Medium,Semi-Urban,71.6,Low Risk–Low Need
+B0448,Female,35,45435,24,92.6,0,0.5,0,282,11,181,84.8,Low,Urban,83.8,Low Risk–Low Need
+B0449,Male,42,40907,6,99.8,0,0.86,0,226,10,248,93.0,High,Semi-Urban,94.9,Low Risk–High Need
+B0450,Female,34,23409,6,62.1,0,0.98,0,276,3,101,87.6,Medium,Rural,72.8,Low Risk–Low Need
+B0451,Female,46,26514,12,66.9,0,0.61,1,164,9,231,82.1,Low,Urban,76.7,Low Risk–Low Need
+B0452,Female,48,39866,18,83.3,1,0.83,0,188,10,192,69.7,High,Rural,61.7,Medium Risk
+B0453,Female,43,12983,9,93.2,0,0.87,0,137,11,251,77.0,Low,Rural,90.1,Low Risk–High Need
+B0454,Female,34,41705,18,75.6,0,0.92,1,98,10,80,98.7,Low,Urban,78.2,Low Risk–Low Need
+B0455,Male,44,30662,24,63.5,0,0.71,0,198,11,89,86.3,Low,Rural,69.9,Medium Risk
+B0456,Male,22,33510,9,64.8,0,0.65,0,164,10,287,82.6,Low,Rural,79.2,Low Risk–Low Need
+B0457,Female,46,22651,12,81.7,0,0.66,1,243,3,189,97.3,Medium,Rural,83.3,Low Risk–Low Need
+B0458,Female,34,38535,12,40.2,0,0.86,1,112,5,279,83.5,Medium,Urban,71.2,Low Risk–Low Need
+B0459,Male,27,16640,9,77.2,1,0.91,1,153,8,263,81.0,Low,Rural,65.3,Medium Risk
+B0460,Male,23,25317,6,61.3,0,0.59,0,132,3,192,90.4,Medium,Urban,73.6,Low Risk–Low Need
+B0461,Female,43,17564,9,87.7,0,0.69,1,152,2,296,88.5,Low,Rural,90.1,Low Risk–High Need
+B0462,Male,38,37345,24,45.6,1,0.95,1,205,4,129,67.7,Medium,Urban,44.3,High Risk–High Need
+B0463,Female,58,38687,6,75.3,0,0.9,0,66,5,91,78.9,Low,Semi-Urban,75.5,Low Risk–Low Need
+B0464,Male,55,23737,12,68.9,1,0.99,1,55,9,168,78.9,Low,Rural,57.7,Medium Risk
+B0465,Female,35,19323,9,78.5,0,0.88,1,196,7,288,75.1,Low,Rural,85.9,Low Risk–High Need
+B0466,Male,45,25229,18,43.9,1,0.7,0,233,3,267,80.7,Low,Rural,50.0,High Risk–High Need
+B0467,Female,57,18502,18,74.8,0,0.8,0,279,10,233,76.5,Medium,Urban,81.0,Low Risk–Low Need
+B0468,Male,48,10545,24,73.7,1,0.83,1,77,3,191,68.0,Medium,Urban,57.5,Medium Risk
+B0469,Male,30,47114,18,73.6,1,0.54,1,243,6,157,76.5,Low,Semi-Urban,54.2,High Risk–High Need
+B0470,Female,59,39430,9,76.2,0,0.77,0,87,5,248,62.9,Medium,Semi-Urban,80.0,Low Risk–Low Need
+B0471,Male,37,19996,9,80.6,1,0.85,1,168,8,243,83.0,Medium,Urban,65.3,Medium Risk
+B0472,Female,59,37788,18,88.3,0,0.58,0,86,9,200,94.1,High,Rural,85.2,Low Risk–High Need
+B0473,Male,42,39969,9,56.2,0,0.89,0,164,6,102,89.0,Low,Rural,69.8,Medium Risk
+B0474,Female,46,23919,24,89.5,0,0.79,0,293,11,250,74.4,Low,Rural,87.4,Low Risk–High Need
+B0475,Male,45,13810,6,69.9,0,0.98,1,117,6,213,63.5,High,Urban,77.9,Low Risk–Low Need
+B0476,Female,37,40586,24,44.6,0,0.52,1,263,3,276,68.1,Medium,Urban,67.1,Medium Risk
+B0477,Male,33,49974,24,43.5,0,0.63,0,267,9,250,81.8,Low,Urban,68.5,Medium Risk
+B0478,Female,40,26371,9,60.1,0,0.8,0,226,3,104,68.3,Low,Semi-Urban,67.5,Medium Risk
+B0479,Male,45,39629,6,87.1,1,0.65,0,92,11,97,81.8,Low,Rural,58.5,Medium Risk
+B0480,Female,24,18436,9,82.5,1,0.86,1,213,7,269,69.3,Medium,Rural,65.4,Medium Risk
+B0481,Female,30,22984,12,87.3,0,0.88,1,107,9,220,94.0,Medium,Semi-Urban,88.8,Low Risk–High Need
+B0482,Female,23,43039,9,71.0,0,0.55,1,62,7,122,75.9,Low,Rural,71.4,Low Risk–Low Need
+B0483,Male,38,29895,9,66.4,0,0.76,1,101,5,157,69.8,Medium,Semi-Urban,72.5,Low Risk–Low Need
+B0484,Female,56,28155,9,48.8,0,0.75,1,107,5,107,92.5,Medium,Rural,66.2,Medium Risk
+B0485,Male,42,20616,6,59.7,0,0.68,0,81,7,225,73.7,Medium,Urban,73.0,Low Risk–Low Need
+B0486,Female,54,47129,9,66.0,0,0.97,0,258,5,138,64.5,Medium,Semi-Urban,72.7,Low Risk–Low Need
+B0487,Male,28,49837,6,45.3,0,0.91,0,154,9,267,82.8,Medium,Rural,73.0,Low Risk–Low Need
+B0488,Female,39,34574,18,53.2,1,0.85,1,277,10,142,83.3,Low,Urban,49.4,High Risk–High Need
+B0489,Male,57,13430,12,75.9,0,0.86,1,296,2,264,88.6,High,Rural,85.4,Low Risk–High Need
+B0490,Male,26,22676,6,84.1,0,0.73,0,237,5,171,69.6,Low,Urban,79.9,Low Risk–Low Need
+B0491,Female,46,20816,18,99.9,0,0.96,1,287,5,258,77.8,Low,Rural,94.1,Low Risk–High Need
+B0492,Male,54,42733,6,96.0,0,0.85,0,132,3,135,71.3,Low,Semi-Urban,84.3,Low Risk–Low Need
+B0493,Male,26,30144,6,78.6,0,0.86,0,235,7,234,63.2,Low,Semi-Urban,81.2,Low Risk–Low Need
+B0494,Female,57,12050,12,65.3,0,0.93,1,148,4,239,95.1,Low,Semi-Urban,81.6,Low Risk–Low Need
+B0495,Male,53,43933,24,78.2,0,0.64,1,287,8,190,89.2,Low,Urban,80.6,Low Risk–Low Need
+B0496,Male,42,34951,24,87.1,0,0.9,1,153,6,216,72.1,Medium,Rural,85.5,Low Risk–High Need
+B0497,Male,41,42413,6,47.1,1,0.6,0,233,5,291,84.0,Low,Urban,52.0,High Risk–High Need
+B0498,Female,26,44801,9,64.6,1,0.67,0,77,6,299,68.1,Medium,Semi-Urban,57.7,Medium Risk
+B0499,Male,26,42913,18,90.4,0,0.67,1,178,9,147,95.6,Low,Rural,84.6,Low Risk–Low Need
+B0500,Female,24,35280,9,63.0,0,0.99,0,219,4,125,64.6,High,Rural,71.0,Low Risk–Low Need
